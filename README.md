@@ -5,12 +5,13 @@
 ```css
 sujalgoel@macbook
 -------------------------
-OS: macOS 27.0 26A428 arm64
-Host: Mac14,9
-Kernel: 27.0.0
+OS: macOS 27.2 26B123 arm64
+Host: Mac17,9
+Kernel: 27.2.0
 Shell: zsh 5.9
-CPU: Apple M2 Pro
-GPU: Apple M2 Pro
+CPU: Apple M5 Pro
+GPU: Apple M5 Pro
+Memory: 48 GB
 -------------------------
 Name: Sujal Goel
 Uptime: 21 Years
@@ -42,7 +43,7 @@ Also: Horrible music taste (vouched by many)
 sujal@srv1927390
 -------------------------
 OS: Ubuntu 24.04.4 LTS x86_64
-Kernel: 6.8.0-138-generic
+Kernel: 6.8.0-147-generic
 Shell: zsh 5.9
 CPU: AMD EPYC 9354P (4) @ 3.25GHz
 Memory: 16 GB
@@ -56,4 +57,13 @@ Access: SSH, reverse tunnels
 Why: The laptop is just a terminal now
 Rule: If it matters, it gets a static IP
 -------------------------
+```
+
+```zsh
+> ls ~/open-source
+```
+
+```css
+gmail-cli     Read + draft across every Gmail account from one command.
+              Can't send, by design.  → github.com/sujalgoel/gmail-cli
 ```
