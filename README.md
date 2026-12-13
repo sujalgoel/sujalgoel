@@ -65,5 +65,5 @@ Rule: If it matters, it gets a static IP
 
 ```css
 gmail-cli     Read + draft across every Gmail account from one command.
-              Can't send, by design.  → github.com/sujalgoel/gmail-cli
+              No send command, by design.  → npm i -g @sujalgoel/gmail-cli
 ```
